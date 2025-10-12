@@ -14,3 +14,13 @@
       <p>Текст</p>
   </li>
 */
+
+import { onHeaderFormSubmit, onTaskListBtnClick } from './js/handlers';
+import { refs } from './js/refs';
+import { renderTasks } from './js/render-tasks';
+import { onThemeBtnClick } from './js/theme-switcher';
+
+renderTasks();
+refs.headerForm.addEventListener('submit', onHeaderFormSubmit);
+refs.tasksList.addEventListener('click', onTaskListBtnClick);
+refs.themeBtn.addEventListener('click', onThemeBtnClick);
